@@ -11,14 +11,16 @@ word = "PYTHON"
 
 # Positive indexing
 
-print(word[0])
-print(word[1])
-print(word[2])
-print(word[3])
+print(word[0]) #P
+print(word[1]) #Y
+print(word[2]) #T
+print(word[3]) #H
+# print(word[6])
 
 # Negative indexing
 
-print(word[-1])
-print(word[-2])
-print(word[-3])
-print(word[-6])
+print(word[-1]) #N
+print(word[-2]) #O
+print(word[-3]) #H
+print(word[-6]) #P
+print(word[-7])

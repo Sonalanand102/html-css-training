@@ -23,4 +23,5 @@ print(f"Total amount: {price * quantity}")
 
 price = 123.45567
 
+
 print(f"Price: {price:.2f}")
